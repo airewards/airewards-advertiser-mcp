@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Manage AIRewards advertiser campaigns, creatives, performance and billing from your AI assistant.",
+  "name": "tech.airewards/advertiser-mcp",
+  "remotes": [
+    {
+      "headers": [
+        {
+          "description": "Bearer token: your AIRewards developer token (Profile > Developer Settings). Format: Bearer YOUR_TOKEN",
+          "isRequired": true,
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ],
+      "type": "streamable-http",
+      "url": "https://www.airewards.tech/mcp"
+    }
+  ],
+  "title": "AIRewards Advertiser",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.airewards.tech"
+}
